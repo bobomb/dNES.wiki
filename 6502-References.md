@@ -1,0 +1,1 @@
+[KIM-1 User Manual](http://archive.6502.org/books/kim1_user_manual.pdf)
